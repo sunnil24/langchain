@@ -1,9 +1,13 @@
 ipykernel
 python-dotenv
 langchain
-langchain_community
+langchain-community
 pypdf
 bs4
 wikipedia
 langchain-text-splitters
 requests
+langchain-openai
+chromadb
+streamlit
+ollama
