@@ -11,3 +11,6 @@ langchain-openai
 chromadb
 streamlit
 ollama
+langchain_groq
+langchain-core
+langchain
